@@ -1,4 +1,4 @@
-# PetCare Scheduler Console Application
+# Pet Care Scheduler Console Application
 
 ![Java](https://img.shields.io/badge/Java-JDK%2025-orange)
 ![Console App](https://img.shields.io/badge/Application-Console-blue)
